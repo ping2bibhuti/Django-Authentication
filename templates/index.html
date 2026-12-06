@@ -1,0 +1,14 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logged in user!</title>
+</head>
+<body>
+   <img class="mb-4" src="{% static '1.avif' %}" alt="" width="72" height="57">
+  <h2>Welocome to {{request.user}} page</h2>
+  <a href="/logout">Logout</a>
+</body>
+</html>
